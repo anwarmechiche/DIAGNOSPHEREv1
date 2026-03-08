@@ -10,7 +10,7 @@ import OrdersPage from './OrdersPage'
 import { db } from '@/utils/supabase/client'
 import MerchantSettingsTab from '@/components/Merchant/MerchantSettingsTab'
 import { Product, Client, Order } from '@/utils/supabase/types'
-import StatBI from './StatBI'  // Le fichier que tu veux importer
+import StatBI from './statBI'  // Le fichier que tu veux importer
 interface MerchantDashboardProps {
   merchantId: string
   user: any
@@ -807,4 +807,5 @@ const handleClientSubmit = async (clientData: Partial<Client>) => {
 )}
     </div>
   )
+
 }
